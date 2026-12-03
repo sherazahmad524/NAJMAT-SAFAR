@@ -1,0 +1,8 @@
+{
+  "name": "Najmat Safar Services",
+  "description": "Multiplatform customer booking and travel agent portal for Umrah, Hajj, Visas, Makkah & Madinah Hotels, Transport & Haramain Train, and Saudi Heritage Ziyaraat Tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-arabic: 'Amiri', 'Cairo', serif;
+    --color-royal-dark: #070e1e;
+    --color-royal-navy: #0b1736;
+    --color-royal-blue: #133e87;
+    --color-royal-cobalt: #1d4ed8;
+    --color-gold-accent: #d4af37;
+    --color-gold-light: #f3e5ab;
+    --color-gold-deep: #b8860b;
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+  }
+
+html {
+  scroll-padding-top: 80px;
+}
+
+  body {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #080f22;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-arabic);
+    line-height: 1.7;
+  }
+
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+    font-family: var(--font-arabic);
+  }
+}
+
+/* Hide scrollbars cleanly across horizontal navigation and filter strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom luxury gold & royal blue scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080f22;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b2a4e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Print-only voucher and catalog isolation */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-page-break {
+    page-break-after: always;
+    break-after: page;
+  }
+  img {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-modal-root {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  .print-voucher-card {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 2px solid #b8860b !important;
+    box-shadow: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .print-voucher-card * {
+    color: #0f172a !important;
+    background-color: transparent !important;
+  }
+}
+
+/* React DatePicker Dark & Gold Theme Custom Overrides */
+.react-datepicker {
+  background-color: #091533 !important;
+  border: 1px solid #d4af37 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5) !important;
+}
+.react-datepicker__header {
+  background-color: #0e1d3f !important;
+  border-bottom: 1px solid #1e3a73 !important;
+  border-top-left-radius: 0.75rem !important;
+}
+.react-datepicker__current-month, .react-datepicker__day-name, .react-datepicker-time__header {
+  color: #f3e5ab !important;
+}
+.react-datepicker__day {
+  color: #cbd5e1 !important;
+}
+.react-datepicker__day:hover {
+  background-color: #1e3a73 !important;
+  color: #fff !important;
+  border-radius: 50% !important;
+}
+.react-datepicker__day--selected, .react-datepicker__day--in-range, .react-datepicker__day--in-selecting-range {
+  background-color: #d4af37 !important;
+  color: #070e22 !important;
+  font-weight: bold !important;
+  border-radius: 50% !important;
+}
+.react-datepicker__navigation-icon::before {
+  border-color: #d4af37 !important;
+}
+.react-datepicker__day.ns-cal-high-season {
+  background-color: rgba(212, 175, 55, 0.16) !important;
+  color: #fde68a !important;
+  border: 1px solid rgba(212, 175, 55, 0.45) !important;
+  border-radius: 0.45rem !important;
+  font-weight: 700 !important;
+}
+.react-datepicker__day.ns-cal-weekend:not(.react-datepicker__day--selected):not(.react-datepicker__day--in-range) {
+  box-shadow: inset 0 -2px 0 0 #38bdf8 !important;
+  color: #bae6fd !important;
+}
+.react-datepicker__day.ns-cal-high-season.ns-cal-weekend:not(.react-datepicker__day--selected):not(.react-datepicker__day--in-range) {
+  background-color: rgba(217, 119, 6, 0.25) !important;
+  border-color: rgba(251, 191, 36, 0.7) !important;
+  box-shadow: inset 0 -2px 0 0 #38bdf8 !important;
+}
+.react-datepicker__day--selected.ns-cal-high-season,
+.react-datepicker__day--in-range.ns-cal-high-season,
+.react-datepicker__day--in-selecting-range.ns-cal-high-season {
+  background-color: #d4af37 !important;
+  color: #070e22 !important;
+  border-color: #f3e5ab !important;
+  border-radius: 50% !important;
+}
+
+
+
